@@ -1,0 +1,127 @@
+body {
+    font-family: cursive, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    position:relative;
+
+}
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+    position: relative;
+}
+nav {
+    background-color: aqua;
+    margin: 20px 0;
+    text-align: right;
+    word-spacing: 50px;;
+    letter-spacing: 1px;
+    padding: 10px;
+    margin-top: 0px;
+
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+nav a {
+    text-decoration: underline;
+    color: #333;
+}
+nav a:hover {
+    color: #007bff;
+}
+section{
+     padding: 20px;
+    background-color: #fff;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.about{
+    background-color: #e9ecef;
+    padding: 20px;
+    border-radius: 5px;
+
+}
+.products{
+    padding: 20px;
+    background-color: #fff;
+    margin: 20px auto;
+    max-width: 800px;
+    
+}
+
+.contact{
+    padding: 20px;
+    background-color: #fff;
+    margin: 20px auto;
+    max-width: 800px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 20px;
+    display: flex;
+    word-spacing: 5px;
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 15px 10px; 
+    
+}
+input{
+    padding: 20px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 50%;
+    box-sizing: border-box;
+    outline: none;
+}
+select{
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 52%;
+    box-sizing: border-box;
+    outline: none;
+}
+textarea{
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 52%;
+    box-sizing: border-box;
+    outline: none;
+}
+button{
+    background-color: aqua;
+    color: #333;
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #333;
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+footer p {
+    margin: 0;
+}
+h1, h2 {
+    color: aqua;
+}
