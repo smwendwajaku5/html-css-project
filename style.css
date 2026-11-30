@@ -1,11 +1,12 @@
 :root {
-    --ink: #10243a;
-    --muted: #66758a;
-    --cream: #f7f8f3;
+    --ink: #211734;
+    --muted: #746b81;
+    --cream: #fff9f5;
     --white: #ffffff;
-    --lime: #d9ff65;
-    --blue: #2446d8;
-    --line: #e3e7ee;
+    --coral: #ff6257;
+    --gold: #ffc857;
+    --violet: #7047e8;
+    --line: #eee5e8;
 }
 
 * {
@@ -20,15 +21,18 @@ body {
     margin: 0;
     color: var(--ink);
     background: var(--cream);
-    font-family: "Segoe UI", Arial, sans-serif;
+    font-family: "DM Sans", "Segoe UI", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
 }
 
 header {
     min-height: 680px;
     color: var(--white);
     background:
-        radial-gradient(circle at 82% 30%, rgba(217, 255, 101, 0.12), transparent 18rem),
-        linear-gradient(135deg, #132a4b 0%, #09172b 100%);
+        radial-gradient(circle at 82% 30%, rgba(255, 98, 87, 0.24), transparent 19rem),
+        radial-gradient(circle at 12% 100%, rgba(112, 71, 232, 0.28), transparent 27rem),
+        linear-gradient(135deg, #31144b 0%, #17132f 100%);
     overflow: hidden;
 }
 
@@ -57,7 +61,7 @@ header {
     display: grid;
     place-items: center;
     color: var(--ink);
-    background: var(--lime);
+    background: var(--coral);
     border-radius: 50%;
 }
 
@@ -76,13 +80,13 @@ header {
 }
 
 .nav-links a:hover {
-    color: var(--lime);
+    color: var(--gold);
 }
 
 .nav-links .nav-cta {
     padding: 12px 18px;
-    color: var(--ink);
-    background: var(--lime);
+    color: #281536;
+    background: var(--coral);
     border-radius: 999px;
 }
 
@@ -103,7 +107,7 @@ header {
 .eyebrow {
     display: inline-block;
     margin-bottom: 16px;
-    color: var(--blue);
+    color: var(--violet);
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.16em;
@@ -111,19 +115,21 @@ header {
 }
 
 header .eyebrow {
-    color: var(--lime);
+    color: var(--gold);
 }
 
 .hero h1 {
     max-width: 650px;
     margin: 0 0 22px;
     font-size: clamp(48px, 6vw, 78px);
+    font-family: "Manrope", "DM Sans", sans-serif;
+    font-weight: 800;
     line-height: 0.98;
     letter-spacing: -0.055em;
 }
 
 .hero h1 span {
-    color: var(--lime);
+    color: var(--coral);
 }
 
 .hero-copy > p {
@@ -149,8 +155,8 @@ header .eyebrow {
 }
 
 .button-primary {
-    color: var(--ink);
-    background: var(--lime);
+    color: #281536;
+    background: var(--coral);
 }
 
 .button-secondary {
@@ -174,7 +180,7 @@ header .eyebrow {
     bottom: 30px;
     width: 390px;
     height: 390px;
-    background: linear-gradient(145deg, #345fe6, #18318a);
+    background: linear-gradient(145deg, #ff7766, #7047e8 82%);
 }
 
 .orb-two {
@@ -182,7 +188,7 @@ header .eyebrow {
     top: 80px;
     width: 110px;
     height: 110px;
-    background: var(--lime);
+    background: var(--gold);
 }
 
 .device-card {
@@ -220,7 +226,7 @@ header .eyebrow {
 .device-line {
     width: 70%;
     height: 4px;
-    background: var(--lime);
+    background: var(--coral);
     border-radius: 999px;
 }
 
@@ -239,6 +245,8 @@ main section {
 .contact-copy h2 {
     margin: 0 0 14px;
     font-size: clamp(36px, 5vw, 54px);
+    font-family: "Manrope", "DM Sans", sans-serif;
+    font-weight: 800;
     line-height: 1.05;
     letter-spacing: -0.04em;
 }
@@ -267,7 +275,7 @@ main section {
 
 .feature-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 18px 45px rgba(16, 36, 58, 0.09);
+    box-shadow: 0 18px 45px rgba(50, 23, 75, 0.12);
 }
 
 .feature-number {
@@ -276,8 +284,8 @@ main section {
     height: 44px;
     place-items: center;
     margin-bottom: 54px;
-    color: var(--blue);
-    background: #eef1ff;
+    color: var(--violet);
+    background: #f1eaff;
     border-radius: 50%;
     font-size: 12px;
     font-weight: 800;
@@ -286,6 +294,7 @@ main section {
 .feature-card h3 {
     margin: 0 0 10px;
     font-size: 20px;
+    font-family: "Manrope", "DM Sans", sans-serif;
 }
 
 .feature-card p {
@@ -323,13 +332,13 @@ main section {
 
 .product-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 18px 45px rgba(16, 36, 58, 0.09);
+    box-shadow: 0 18px 45px rgba(50, 23, 75, 0.12);
 }
 
 .product-image {
     height: 220px;
     overflow: hidden;
-    background: #edf0f4;
+    background: #f4edf1;
 }
 
 .product-image img {
@@ -355,7 +364,7 @@ main section {
 .product-category {
     display: block;
     margin-bottom: 6px;
-    color: #8490a1;
+    color: var(--violet);
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 0.09em;
@@ -365,11 +374,12 @@ main section {
 .product-info h3 {
     margin: 0;
     font-size: 19px;
+    font-family: "Manrope", "DM Sans", sans-serif;
 }
 
 .product-info .price {
     margin-top: 16px;
-    color: var(--blue);
+    color: var(--violet);
     font-size: 20px;
     font-weight: 800;
 }
@@ -392,7 +402,7 @@ main section {
     background: var(--white);
     border: 1px solid var(--line);
     border-radius: 20px;
-    box-shadow: 0 20px 60px rgba(16, 36, 58, 0.07);
+    box-shadow: 0 20px 60px rgba(50, 23, 75, 0.09);
 }
 
 .form-row {
@@ -418,7 +428,7 @@ textarea {
     width: 100%;
     padding: 14px 15px;
     color: var(--ink);
-    background: #fbfcfd;
+    background: #fffdfc;
     border: 1px solid var(--line);
     border-radius: 10px;
     font: inherit;
@@ -432,14 +442,14 @@ textarea {
 input:focus,
 select:focus,
 textarea:focus {
-    border-color: var(--blue);
-    box-shadow: 0 0 0 3px rgba(36, 70, 216, 0.1);
+    border-color: var(--violet);
+    box-shadow: 0 0 0 3px rgba(112, 71, 232, 0.13);
 }
 
 button {
     padding: 14px 20px;
     color: var(--white);
-    background: var(--blue);
+    background: var(--violet);
     border: none;
     border-radius: 999px;
     font: inherit;
@@ -453,8 +463,8 @@ button span {
 
 footer {
     padding: 28px 24px;
-    color: #aeb9c7;
-    background: #09172b;
+    color: #d4cadf;
+    background: #17132f;
     text-align: center;
     font-size: 13px;
 }
