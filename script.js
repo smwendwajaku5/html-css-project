@@ -119,7 +119,7 @@ document.addEventListener("DOMContentLoaded", () => {
             contactForm.append(status);
         }
 
-        contactForm.addEventListener("submit", (event) => {
+        contactForm.addEventListener("submit", async (event) => {
             event.preventDefault();
 
             if (!contactForm.checkValidity()) {
@@ -128,23 +128,42 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             const submitButton = contactForm.querySelector('button[type="submit"]');
-            const name = document.querySelector("#name")?.value.trim();
+            const name = document.querySelector("#name").value.trim();
 
             if (submitButton) {
                 submitButton.disabled = true;
-                submitButton.innerHTML = 'Sending...';
             }
 
-            window.setTimeout(() => {
-                status.textContent = `Thank you${name ? `, ${name}` : ""}. Your message is ready and our team will be in touch soon.`;
+            status.classList.remove("is-success");
+            status.textContent = "Sending your message...";
+
+            try {
+                const response = await fetch("/api/contact", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        name,
+                        email: document.querySelector("#email").value.trim(),
+                        product: productSelect.value,
+                        message: document.querySelector("#message").value.trim()
+                    })
+                });
+                const result = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(result.error || "We couldn't send your message. Please try again.");
+                }
+
+                status.textContent = `Thank you${name ? `, ${name}` : ""}. Your message has been received. Our team will be in touch soon.`;
                 status.classList.add("is-success");
                 contactForm.reset();
-
+            } catch (error) {
+                status.textContent = error.message || "We couldn't send your message. Please try again.";
+            } finally {
                 if (submitButton) {
                     submitButton.disabled = false;
-                    submitButton.innerHTML = 'Send message <span aria-hidden="true">→</span>';
                 }
-            }, 600);
+            }
         });
     }
 });

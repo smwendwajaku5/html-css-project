@@ -161,17 +161,17 @@
         <div class="form-row">
             <div class="field">
                 <label for="name">Name</label>
-                <input id="name" type="text" placeholder="Enter your name" required>
+                <input id="name" name="name" type="text" placeholder="Enter your name" required>
             </div>
             <div class="field">
                 <label for="email">Email</label>
-                <input id="email" type="email" placeholder="Enter your email" required>
+                <input id="email" name="email" type="email" placeholder="Enter your email" required>
             </div>
         </div>
 
         <div class="field">
             <label for="product">Choose a product</label>
-            <select id="product">
+            <select id="product" name="product">
                 <option>Smartphone</option>
                 <option>Laptop</option>
                 <option>Wireless Headphones</option>
@@ -182,7 +182,7 @@
 
         <div class="field">
             <label for="message">Message</label>
-            <textarea id="message" rows="5" placeholder="How can we help?" required></textarea>
+            <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
         </div>
 
         <button type="submit">Send message <span aria-hidden="true">→</span></button>
